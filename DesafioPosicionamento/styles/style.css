@@ -65,4 +65,25 @@ width: 960px;
     width: 650px;
 }
 
+/* 
+.itens-extremidades-cima{
+    display: flex;
+    flex-direction: row;
+    background-color: plum;
+    justify-content: space-between;
+
+
+} */
+
+
+.roxo{
+    background-color: rgb(231, 40, 238);
+    display: flex;
+    justify-content: space-between;
+}
+/* 
+.quadrado-azul{
+    background-color: aqua;
+    height: 960px;
+} */
 
